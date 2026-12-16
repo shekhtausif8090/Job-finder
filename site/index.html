@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
-<title>Job Tracker & AI News – Sandeep Miriyala</title>
+<title>Job Tracker & AI News – Shekh Tausif</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#000633">
 <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
@@ -173,12 +173,12 @@
       <img src="icons/icon.svg" alt="" width="40" height="40" class="logo">
       <div>
       <h1>Job Tracker</h1>
-      <p class="sub" id="sub">.NET + Agentic AI roles · Sandeep Miriyala</p>
+      <p class="sub" id="sub">Full Stack · Software Engineer · Frontend roles · Shekh Tausif</p>
       </div>
     </div>
     <div class="hbtns">
       <a id="runBtn" class="runbtn" target="_blank" rel="noopener noreferrer" title="Opens GitHub. Tap Run workflow there; new jobs load here by themselves.">▶ Find jobs now</a>
-      <a class="btn resumebtn" href="resume/Sandeep_Miriyala_Resume.pdf" download title="Download the resume that goes with every application">📎 Resume</a>
+      <a class="btn resumebtn" href="resume/Shekh_Tausif_CV.pdf" download title="Download the resume that goes with every application">📎 Resume</a>
       <button id="install" class="green">Install app</button>
       <button id="export" title="Save your Applied / Interview statuses to a file">Backup</button>
       <button id="import" title="Load statuses from a backup file">Restore</button>
@@ -256,7 +256,7 @@
     <input id="dSubject">
     <label>Cover letter / email</label>
     <textarea id="dLetter" placeholder="No cover letter yet – the agent writes one for new jobs scoring 60+."></textarea>
-    <div class="attach">📎 Attachment: <a href="resume/Sandeep_Miriyala_Resume.pdf" target="_blank" rel="noopener">Sandeep_Miriyala_Resume.pdf</a> <span style="color:var(--muted)">(2 pages)</span></div>
+    <div class="attach">📎 Attachment: <a href="resume/Shekh_Tausif_CV.pdf" target="_blank" rel="noopener">Shekh_Tausif_CV.pdf</a> <span style="color:var(--muted)">(1 page)</span></div>
     <div class="foot">
       <button id="dCopy">Copy letter</button>
       <button id="dShare" class="green" title="Opens your email app with the letter and the resume attached">Email with resume</button>
@@ -449,7 +449,7 @@ function openLetter(id) {
   $("dTitle").textContent = j.title;
   $("dWho").textContent = `${j.company} · ${j.location} · ${j.source}`;
   $("dEmail").value = e.email ?? j.recruiter_email ?? "";
-  $("dSubject").value = e.subject ?? (j.cover_subject || `Application for ${j.title} – Sandeep Miriyala`);
+  $("dSubject").value = e.subject ?? (j.cover_subject || `Application for ${j.title} – Shekh Tausif`);
   $("dLetter").value = e.letter ?? j.cover_letter ?? "";
   $("dApply").href = j.url;
   updateMail();
@@ -572,7 +572,7 @@ function mergeMaps(a, b) {
 }
 // This site's repo, from its address: https://OWNER.github.io/REPO/
 const siteRepo = () => {
-  const owner = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "sandeep-miriyala";
+  const owner = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "shekhtausif8090";
   const repo = location.hostname.endsWith(".github.io") ? location.pathname.split("/").filter(Boolean)[0] || "job-finder" : "job-finder";
   return `${owner}/${repo}`;
 };
@@ -618,7 +618,7 @@ function resumeWatch() {
 }
 
 // ---------- Resume attachment ----------
-const RESUME = "resume/Sandeep_Miriyala_Resume.pdf", RESUME_NAME = "Sandeep_Miriyala_Resume.pdf";
+const RESUME = "resume/Shekh_Tausif_CV.pdf", RESUME_NAME = "Shekh_Tausif_CV.pdf";
 function downloadResume() {
   const a = document.createElement("a"); a.href = RESUME; a.download = RESUME_NAME; document.body.appendChild(a); a.click(); a.remove();
 }

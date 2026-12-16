@@ -1,6 +1,6 @@
 // Service worker: app shell + resume from cache, data (jobs + AI news) network-first (offline falls back to last saved list)
-const CACHE = "job-tracker-v11";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "resume/Sandeep_Miriyala_Resume.pdf"];
+const CACHE = "job-tracker-v12";
+const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "resume/Shekh_Tausif_CV.pdf"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));

@@ -387,11 +387,15 @@ fn keyword_score(p: &Profile, j: &mut Job) {
         .unwrap()
         .captures(&text)
     {
-        let min: u32 = c[1].parse().unwrap_or(0);
-        if (7.0..=p.experience_years).contains(&(min as f32)) {
+        let min = c[1].parse::<u32>().unwrap_or(0) as f32;
+        let exp = p.experience_years;
+        // Reward listings whose minimum fits your experience; penalise ones far too junior or too senior
+        if ((exp * 0.5).floor()..=exp).contains(&min) {
             score += 10;
-        } else if min < 4 {
+        } else if min < (exp * 0.3).floor() {
             score -= 15;
+        } else if min > exp + 1.5 {
+            score -= 10;
         }
     }
     if p.exclude.iter().any(|x| text.contains(x.as_str())) {
